@@ -1,4 +1,5 @@
-![](https://drive.google.com/file/d/0ByrPH_e8349-cF9YUHQ0aklRSkU/view?usp=sharing)![source](https://drive.google.com/open?id=0ByrPH_e8349-cF9YUHQ0aklRSkU&authuser=0)Welcome to the JEX wiki!
+![](https://drive.google.com/host/id=0ByrPH_e8349-cF9YUHQ0aklRSkU)
+![source](https://drive.google.com/open?id=0ByrPH_e8349-cF9YUHQ0aklRSkU&authuser=0)Welcome to the JEX wiki!
 
 ## Description
 
