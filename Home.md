@@ -7,7 +7,7 @@ Java-based software and GUI to automatically manage/database large numbers of fi
 1. Go to sourceforge (click to open the link) or paste http://sourceforge.net/projects/jextools/ to your browser
 
 2. Click Download button as shown below and it will automatically download the zip file
-![] https://github.com/jaywarrick/JEX-Wiki/blob/master/1DownLoadJex.jpg
+![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/1DownLoadJex.jpg)
 3. Simply unzip the file anywhere you would like, except maybe your root directory of your hard drive such as 'C:/' as that is often weirdly write protected and can cause issues.
 
 4. Double-click one of the following executable scripts depending on your operating system
