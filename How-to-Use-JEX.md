@@ -1,1 +1,0 @@
-## First time in JEX – Build up your profile
