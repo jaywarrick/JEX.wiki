@@ -3,7 +3,7 @@
 After you starting JEX, you will see the following manual:
 ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/4JEXwindow1.jpg)
 
-1. Create a new User Profile
+1 Create a new User Profile
 
 Click on “create a new user profile” 
 
@@ -17,7 +17,7 @@ Click save.
 
 With the user profile file created, we can now store information regarding what disks or servers you would like to use for storing JEX databases (e.g., any folder on a NAS device, external hardrive, or your PC). There will be a .jex file generated in the folder you select. These locations are remembered by this .jex file so you don't have to constantly relocate them each time you open JEX. These locations are termed JEX "Repositories". This is the highest level of organization of data.
 
-2. Create a new Repository
+2 Create a new Repository
 
 After you click save new user profile, it will show the following window:
 
@@ -37,7 +37,7 @@ Click open.
 
 If you want to delete a repository, click on the cross button
 
-3. Create a new Database
+3 Create a new Database
 
 Click on the icon that has a green plus sign. You will see the following window:
 
@@ -63,7 +63,7 @@ You are initially brought into JEX with tab “Datasets” active.
 
 ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/11JEXworkplace.jpg)
 
-4. Create a new Dataset
+4 Create a new Dataset
 
 Click on “Add Dataset” in the bottom center of the window. The following window will show up:
 
