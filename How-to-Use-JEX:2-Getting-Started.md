@@ -29,7 +29,6 @@ Click open.
 ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/8JEXnewDatabase3.jpg)
 
 If you want to delete a repository, click on the cross button
-
 3. Create a new Database
 Click on the icon that has a green plus sign. You will see the following window:
 
@@ -48,7 +47,6 @@ You can see 7 tabs in the top center of the window. The general rule of thumb is
 You are initially brought into JEX with tab “Datasets” active.
 
 ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/11JEXworkplace.jpg)
-
 4. Create a new Dataset
 Click on “Add Dataset” in the bottom center of the window. The following window will show up:
 
