@@ -17,7 +17,7 @@ You will see this ROI appears on each image
 Click on the save icon in the bottom left corner to save selected ROI
 You will see an icon named “Rectangle 1” appears in the workplace under “BROWSE/SELECT OBJECTS”
 
-![](https://github.com/jaywarrick/JEX-Wiki/blob/master/30JEXcopyROI2.jpg)
+![](https://github.com/jaywarrick/JEX-Wiki/blob/master/31JEXcopyROI2.jpg)
 
 You can also use short cut Ctrl C and Ctrl V to copy a ROI from one image to another but not all.
 
