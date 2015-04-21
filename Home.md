@@ -1,6 +1,5 @@
-![](https://upload.wikimedia.org/wikipedia/commons/d/dc/1859-O_%241_obverse.jpg)
 ![](https://drive.google.com/host/id=0ByrPH_e8349-cF9YUHQ0aklRSkU)
-
+![](https://drive.google.com/open?id=0ByrPH_e8349-cF9YUHQ0aklRSkU&authuser=0)
 ## Description
 
 Java-based software and GUI to automatically manage/database large numbers of files (e.g., images) in a transparent file structure and perform batch processing with standard tools (ImageJ, R, Octave, Weka).
