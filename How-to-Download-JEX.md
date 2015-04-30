@@ -2,7 +2,7 @@
 
 1. Go to sourceforge (click to open the link) or paste http://sourceforge.net/projects/jextools/ to your browser
 
-2. Click Download button as shown below and it will automatically download the zip file
+2. Click Download button as shown below and it will automatically download the zip file. Alternatively, you can choose the files tab and choose the latest release version (i.e., the latest file without "-SNAPSHOT" in the name). The "SNAPSHOT" version is the latest development version that could change while the non-SNAPSHOT versions are fixed and do not change.
 
   ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/1DownLoadJex.jpg)
 
@@ -11,7 +11,7 @@
 4. Double-click one of the following executable scripts depending on your operating system
   * JEX for Window.bat for Windows
   * JEX for Mac.command for Mac
-  * JEX-<version #>-SNAPSHOT-all.jar for Linux users; run the jar from the command line to change the memory settings (-Xmx<memory size in MB>m) to allocate more memory to the application
+  * JEX-\<version #\>-SNAPSHOT-all.jar for Linux users; run the jar from the command line to change the memory settings (-Xmx<memory size in MB>m) to allocate more memory to the application
 
   ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/2JEXzip.jpg)
 
