@@ -1,17 +1,9 @@
-Now we have created a workflow with two functions “Measure Roi Region to ARFF” and then “Export Table Files” 
+Instead of re-opening each function every time get back to JEX, an easier way is save your workflow and reload it when you come back. So far, we have created a workflow with two functions (i.e., “Measure Roi Region to ARFF” and “Export Table Files”). We will save and load this workflow.
 
-Instead of re-open each function every time get back to JEX, an easier way is save this workflow and reload it when get back.
+You can see there are three large buttons labeled “LOAD”, “SAVE”, and “RUN” on the right side of the upper-middle panel of the "Processing Tab" (Tab \#5). When you click “RUN”, it will run the whole work flow from left to right and save this workflow automatically into the database as an object (i.e., you will see a workflow icon under “BROWSE/SELECT OBJECTS” labeled with the first and last function in the workflow and then numbered if there are duplicate names). If you double-click this object it will reload the workflow, adding it to whatever you currently have. 
 
-You can see there are three large buttons on the side of function windows “LOAD”, “SAVE”, and “RUN”
+However, you can save these workflows elsewhere as well if you click on “SAVE” button. After clicking, simply name the workflow and choose to the folder you want to save it in. You can reload this saved workflow by clicking on “LOAD” and selecting the file. The file extension on the file makes no difference, it is treated as a text file.
 
-When you click “RUN”, it will run the whole work flow from left to right and save this workflow automatically. You will see a workflow icon under “BROWSE/SELECT OBJECTS”.
-
-You can click on “SAVE” to save current workflow to the folder you want and enter a name for it
-
-You can reload a saved workflow by clicking on “LOAD”
-
-The right and left arrows on the top of the function window allow you to change its order in the workflow, move forward by one or move backward by one.
-
-The cross on the top of the function window allows you to delete this function in the workflow
+Within these workflows you can re-order the functions. This is done by clicking the right or left arrows on the top of the function panels on either side of the function panel title. Each click moves the function forward or backward by one position. The cross on the top of the function panel allows you to delete this function from the workflow.
 
 ![](https://github.com/jaywarrick/JEX-Wiki/blob/master/35RunSaveLoadWorkflow.jpg)
