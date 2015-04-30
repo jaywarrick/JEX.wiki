@@ -9,9 +9,9 @@
 3. Simply unzip the file anywhere you would like, except maybe your root directory of your hard drive such as 'C:/' as that is often weirdly write protected and can cause issues.
 
 4. Double-click one of the following executable scripts depending on your operating system
-- JEX for Window.bat for Windows
-- JEX for Mac.command for Mac
-- JEX-<version #>-SNAPSHOT-all.jar for Linux users; run the jar from the command line to change the memory settings (-Xmx<memory size in MB>m) to allocate more memory to the application
+..* JEX for Window.bat for Windows
+..* JEX for Mac.command for Mac
+..* JEX-<version #>-SNAPSHOT-all.jar for Linux users; run the jar from the command line to change the memory settings (-Xmx<memory size in MB>m) to allocate more memory to the application
 
 ![] (https://github.com/jaywarrick/JEX-Wiki/blob/master/2JEXzip.jpg)
 
