@@ -4,7 +4,7 @@ import a single image
 
 Select type of object as image
 
-Select Dimension as 1D (eg. image stack)
+Select Dimension as "0D (eg. image)"
 
 Type in an Object name (eg. MyImage)
 
