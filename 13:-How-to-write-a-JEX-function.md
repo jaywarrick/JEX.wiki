@@ -8,9 +8,9 @@ Typically to develop such functions, it is easiest to just clone the repository 
 
 Packages and classes referred to in the template can be found at 
 
-[https://github.com/jaywarrick/JEX]
+https://github.com/jaywarrick/JEX
 
-[https://github.com/jaywarrick/JEX-CTCPlugins]
+https://github.com/jaywarrick/JEX-CTCPlugins
 
 #### JEX Function coding standards/guidelines
 
