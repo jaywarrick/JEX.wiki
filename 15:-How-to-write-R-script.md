@@ -3,6 +3,8 @@ It is preferred to separate code for data analysis into two files/scripts, one f
 
 Script_HelperFunctions.R: The purpose of this file is to load any necessary libraries for the script, and to define helpful functions to simplify the main script file, improving readability and reuse of code.
 
+### Sample code
+
 ```r
 # Load necessary packages
 library(foreign)
