@@ -40,7 +40,7 @@ helperFunction2 <- function(functionData, parameter1=1, parameter2=2)
 
 The purpose of this file is to succinctly perform a set of data manipulations (e.g., data normalization, statistical analysis) and reporting (e.g., via plotting or table generation). This file should make use of a helper function file (depending on the overall complexity of the script, i.e., unless having two files makes things more complicated or confusing). 
 
-```
+```r
 # Source the helper functions file to pull in necessary libraries and define necessary functions
 source('<path to helper functions R-file>')
 
