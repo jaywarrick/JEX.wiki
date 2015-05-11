@@ -1,3 +1,4 @@
+### Cloning/Downloading the JEX git repository
 The official site for bug tracking and the code repository is at
 [https://github.com/jaywarrick/JEX](https://github.com/jaywarrick/JEX)
 
@@ -20,10 +21,7 @@ Select the JEX/pom.xml (notice all caps) and the pom.xml files under this pom (j
 
      * Choose to run the configuration to run JEX.
 
-
-### Cloning/Downloading the JEX git repository
-
-If you wish to develop a *JEX Function only*, we have a template project that you can use.
+## If you wish to develop a *JEX Function only*, we have a template project that you can use.
 
 3. Go to [https://github.com/jaywarrick/JEX-CTCPlugins](https://github.com/jaywarrick/JEX-CTCPlugins) and click the "Download ZIP" to download a copy of the source-code files stored on github. Likewise, forking the repository is a great way to do things if you are familiar with GitHub.
 
