@@ -1,9 +1,8 @@
 ### R Script coding standards/guidelines
 It is preferred to separate code for data analysis into two files/scripts, one for “helper” functions and another that uses the helper functions to perform the task at hand. The following are example templates for these two types of files.
 
-Script_HelperFunctions.R: The purpose of this file is to load any necessary libraries for the script, and to define helpful functions to simplify the main script file, improving readability and reuse of code.
-
-### Sample code
+### Sample code "Script_HelperFunctions.R" 
+The purpose of this file is to load any necessary libraries for the script, and to define helpful functions to simplify the main script file, improving readability and reuse of code.
 
 ```r
 # Load necessary packages
@@ -35,8 +34,13 @@ helperFunction2 <- function(functionData, parameter1=1, parameter2=2)
      return(result)
 }
 
+```
 
-Script.R: The purpose of this file is to succinctly perform a set of data manipulations (e.g., data normalization, statistical analysis) and reporting (e.g., via plotting or table generation). This file should make use of a helper function file (depending on the overall complexity of the script, i.e., unless having two files makes things more complicated or confusing). 
+### Sample code "Script.R"
+
+The purpose of this file is to succinctly perform a set of data manipulations (e.g., data normalization, statistical analysis) and reporting (e.g., via plotting or table generation). This file should make use of a helper function file (depending on the overall complexity of the script, i.e., unless having two files makes things more complicated or confusing). 
+
+```
 # Source the helper functions file to pull in necessary libraries and define necessary functions
 source('<path to helper functions R-file>')
 
