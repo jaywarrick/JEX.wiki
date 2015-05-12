@@ -42,6 +42,8 @@ Guidelines for structure/order of function code.
 
 12.	Place any additional methods needed to help simplify code in the “run” method near the end of the file.
 
+See the JEXPlugin abstract class for other methods that can be overridden if necessary / desired such as those to initialize or finalize a function, or ticket (i.e., the group of functions of a single type run together either in parallel or in sequence depending on the value of "getMaxThreads").
+
 ### Sample code of "Template Function"
 ```java
 // Define package name as "plugins" as show here
