@@ -42,7 +42,7 @@ Guidelines for structure/order of function code.
 
 12.	Place any additional methods needed to help simplify code in the “run” method near the end of the file.
 
-### Sample code of "Adjust Image"
+### Sample code of "Template Function"
 ```java
 // Define package name as "plugins" as show here
 package function.plugin.mechanism;
