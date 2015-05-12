@@ -45,7 +45,7 @@ Guidelines for structure/order of function code.
 ### Sample code of "Adjust Image"
 ```java
 // Define package name as "plugins" as show here
-package plugins;
+package function.plugin.mechanism;
 
 // Import needed classes here 
 import java.util.TreeMap;
@@ -69,10 +69,10 @@ import function.plugin.mechanism.ParameterMarker;
 // Specify plugin characteristics here
 @Plugin(
 		type = JEXPlugin.class,
-		name="Adjust Image Intensities",
-		menuPath="Image Processing",
+		name="Template Function",
+		menuPath="Templates",
 		visible=true,
-		description="Adjust defined intensities in the original image to be new defined intensities, scaling all other intensities accordingly."
+		description="Example of a file to define a JEX function/plugin. Doesn't do anything but print the parameters provided by the user."
 		)
 public class Template extends JEXPlugin {
 
